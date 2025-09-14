@@ -1,0 +1,84 @@
+﻿@model IEnumerable<Go_express.Models.Trips>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Date)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Destination)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TransportationMethod)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Hotel)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Describtion)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.MinD)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.MaxD)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Price)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TypeCat)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Date)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Destination)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TransportationMethod)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Hotel)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Describtion)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.MinD)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.MaxD)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Price)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TypeCat)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Number">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Number">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Number">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

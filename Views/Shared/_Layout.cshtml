@@ -1,0 +1,97 @@
+﻿
+<!doctype html>
+<html lang="en" >
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="icon" href="/docs/4.0/assets/img/favicons/favicon.ico">
+    <link href="~/twitter-bootstrap/css/bootstrap.css" rel="stylesheet" />
+    <!--  <link rel="canonical" href="https://getbootstrap.com/docs/4.0/examples/jumbotron/">-->
+    <title>  حجز طيران , حجز فنادق , عروض , رحلات </title>
+
+    background-image: url(../images/header-bg.jpg)!important;
+    background-position: center -90px;
+    background-attachment: fixed;
+    background-size: cover;
+
+    <!-- Bootstrap core CSS -->
+    <link href="../../dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <link href="jumbotron.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top " style="background-color: #e93b0a" >
+        <a class="navbar-brand" asp-action="Index" asp-controller="Home">GO Express Tours</a>
+        <div class="collapse navbar-collapse" id="navbarsExampleDefault"  >
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item">
+                    <a class="nav-link" asp-action="Index" asp-controller="Home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" asp-action="index" asp-controller="Trips">Log-in</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <hr />
+    <main role="main">
+
+        <!-- Main jumbotron for a primary marketing message or call to action -->
+        <div class="jumbotron" style="background-color: #e93b0a">
+            <div class="container" style=" font-family: DroidKufi-Regular; color: #ffffff; ">
+                <h1 class="display-3"> GO Express Tours </h1>
+                <p><h2> وفر و ابحث عروض الطيران و الرحلات في مكان واحد </h2></p>
+
+            </div>
+        </div>
+
+        @RenderBody();
+
+
+
+    </main>
+
+    <footer class="pt-4 my-md-5 pt-md-5 border-top">
+        <center>
+            <div class="row" style="padding:50px">
+
+                <div class="col-6 col-md">
+                    <h5>تواصل معنا</h5>
+                    <ul class="list-unstyled text-small">
+                        <li><a class="text-muted" href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+                        <li><a class="text-muted" href="https://www.youtube.com/" target="_blank">Youtube</a></li>
+                        <li><a class="text-muted" href="https://www.instagram.com/" target="_blank">instagram</a></li>
+                        <li><a class="text-muted" href="https://twitter.com/" target="_blank">Twitter</a></li>
+                        <li><a class="text-muted" href="https://www.google.com.eg/maps" target="_blank">Location Map</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md">
+                    <h5>الحجز و الاستعلام بالارقام التالية </h5>
+                    <ul class="list-unstyled text-small">
+                        <li><a class="text-muted"  >0100000000000</a></li>
+                        <li><a class="text-muted"  >0112000000000</a></li>
+                        <li><a class="text-muted" >0120000000000</a></li>
+                        <li><a class="text-muted" >0220000000000</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </center>
+    </footer>
+
+    <!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script>window.jQuery || document.write('<script src="../../assets/js/vendor/jquery-slim.min.js"><\/script>')</script>
+    <script src="../../assets/js/vendor/popper.min.js"></script>
+    <script src="../../dist/js/bootstrap.min.js"></script>
+    <script src="~/twitter-bootstrap/js/bootstrap.js"></script>
+</body>
+</html>

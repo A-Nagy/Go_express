@@ -1,0 +1,36 @@
+﻿@model Go_express.Models.Members
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<h1>Login</h1>
+
+   
+    <hr />
+    <center>
+        <div class="row">
+
+            <div class="col-md-4">
+
+                <form  asp-action="MemberLogin" >
+
+
+                    <h1 class="h3 mb-3 font-weight-normal">Please sign in</h1>
+                    <label for="inputEmail" class="sr-only">User Name</label>
+                    <input type="text" id="username" class="form-control" placeholder="User Name" required autofocus>
+                    <br />
+                    <label for="inputPassword" class="sr-only">Password</label>
+                    <input type="password" id="inputPassword" class="form-control" placeholder="Password" required>
+                    <br /><br />
+
+                    <button class="btn btn-lg btn-primary btn-block" type="submit">Sign in</button>
+
+                </form>
+
+            </div>
+        </div>
+    </center>
+        <div>
+            <a asp-action="Index" asp-controller="Home">Back to List</a>
+        </div>
